@@ -9,3 +9,8 @@ console.log(`Suma: ${(num1 + num2).toFixed(2)}`);
 console.log(`Resta: ${(num1 - num2).toFixed(2)}`);
 console.log(`Multiplicación: ${(num1 * num2).toFixed(2)}`);
 console.log(`División: ${(num1 / num2).toFixed(2)}`);
+<footer>
+     <p> camilo gaviria - F152t04
+            <a href="../../index.html">Volver al índice</a>
+        </p>
+    </footer>

@@ -4,3 +4,8 @@ console.log("Paso a paso:");
 console.log("parseFloat('10.5'):", parseFloat("10.5"));
 console.log("parseInt('20.7'):", parseInt("20.7"));
 console.log("Number('2'):", Number("2"));
+<footer>
+     <p> camilo gaviria - F152t04
+            <a href="../../index.html">Volver al índice</a>
+        </p>
+    </footer>
